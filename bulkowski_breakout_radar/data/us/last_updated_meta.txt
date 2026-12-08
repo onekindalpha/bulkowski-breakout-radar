@@ -1,4 +1,4 @@
 market=US
 source=github_actions
-updated_kst=2026-12-05 12:04:56 KST
-updated_utc=2026-12-05 03:04:56 UTC
+updated_kst=2026-12-08 16:19:34 KST
+updated_utc=2026-12-08 07:19:34 UTC

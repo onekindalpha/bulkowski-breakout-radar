@@ -28,10 +28,10 @@ AVB	too_short(len=1)
 TECH	too_short(len=1)
 BK	no_ohlcv_or_columns
 CTRA	no_ohlcv_or_columns
-SATS	too_short(len=33)
+SATS	too_short(len=34)
 EA	too_short(len=1)
 EQR	too_short(len=1)
 KVUE	too_short(len=1)
 PSKY	too_short(len=1)
-Q	weekly_too_short(len=58)
+Q	weekly_too_short(len=59)
 WBD	too_short(len=1)
