@@ -9,16 +9,16 @@ Overlay purpose: reward strong company/theme/cycle/news/flow stories while keepi
 (none)
 
 --- NEW ENTRY / SAFE ONLY ---
-01. DPZ  [STOCK] | entry=[1;92mENTRY OK[0m | thesis=NO OVERLAY(0.0) | [1;96mNEAR BREAKOUT[0m | grade=A score=5.0 | price=363.24 break=370.27 | dist=+1.94% room=+2.46% | 10dma=+1.98% 40dma=+9.40% 50dma=+11.50% 200dma=+8.02% | valid setup -> confirm volume and keep break as control line
-02. STZ  [STOCK] | entry=[1;92mENTRY OK[0m | thesis=NO OVERLAY(0.0) | [1;96mNEAR BREAKOUT[0m | grade=A score=4.0 | price=146.41 break=149.47 | dist=+2.09% room=+2.06% | 10dma=+3.01% 40dma=+5.48% 50dma=+9.09% 200dma=+4.77% | valid setup -> confirm volume and keep break as control line
-03. A  [STOCK] | entry=[1;92mENTRY OK[0m | thesis=NO OVERLAY(0.0) | [1;96mNEAR BREAKOUT[0m | grade=A score=9.0 | price=184.95 break=188.99 | dist=+2.18% room=+2.18% | 10dma=+1.95% 40dma=+4.80% 50dma=+5.51% 200dma=+30.50% | valid setup -> confirm volume and keep break as control line
-04. CNP  [STOCK] | entry=[1;92mENTRY OK[0m | thesis=NO OVERLAY(0.0) | [1;96mNEAR BREAKOUT[0m | grade=A score=7.0 | price=41.83 break=42.76 | dist=+2.22% room=+2.22% | 10dma=+2.36% 40dma=+2.68% 50dma=+4.22% 200dma=+0.51% | valid setup -> confirm volume and keep break as control line
-05. SPGI  [STOCK] | entry=[1;92mENTRY OK[0m | thesis=NO OVERLAY(0.0) | [1;96mNEAR BREAKOUT[0m | grade=A score=9.0 | price=475.33 break=485.99 | dist=+2.24% room=+2.24% | 10dma=+2.77% 40dma=+4.60% 50dma=+7.41% 200dma=+13.54% | valid setup -> confirm volume and keep break as control line
-06. WM  [STOCK] | entry=[1;92mENTRY OK[0m | thesis=NO OVERLAY(0.0) | [1;96mNEAR BREAKOUT[0m | grade=A score=7.0 | price=244.42 break=249.92 | dist=+2.25% room=+2.25% | 10dma=+0.10% 40dma=+3.34% 50dma=+6.02% 200dma=+7.73% | valid setup -> confirm volume and keep break as control line
-07. BAX  [STOCK] | entry=[1;92mENTRY OK[0m | thesis=NO OVERLAY(0.0) | [1;96mNEAR BREAKOUT[0m | grade=A score=9.0 | price=26.98 break=27.59 | dist=+2.26% room=+2.26% | 10dma=+1.65% 40dma=+5.30% 50dma=+6.74% 200dma=+22.43% | valid setup -> confirm volume and keep break as control line
-08. TRV  [STOCK] | entry=[1;92mENTRY OK[0m | thesis=NO OVERLAY(0.0) | [1;96mNEAR BREAKOUT[0m | grade=A score=9.0 | price=408.73 break=418.00 | dist=+2.27% room=+2.27% | 10dma=+1.17% 40dma=+2.92% 50dma=+4.74% 200dma=+18.85% | valid setup -> confirm volume and keep break as control line
-09. FTV  [STOCK] | entry=[1;92mENTRY OK[0m | thesis=NO OVERLAY(0.0) | [1;96mNEAR BREAKOUT[0m | grade=A score=6.0 | price=67.41 break=68.94 | dist=+2.27% room=+2.27% | 10dma=+0.66% 40dma=+4.86% 50dma=+7.47% 200dma=+12.33% | valid setup -> confirm volume and keep break as control line
-10. RSG  [STOCK] | entry=[1;92mENTRY OK[0m | thesis=NO OVERLAY(0.0) | [1;96mNEAR BREAKOUT[0m | grade=A score=6.0 | price=251.01 break=256.79 | dist=+2.30% room=+2.30% | 10dma=+0.22% 40dma=+3.23% 50dma=+5.87% 200dma=+13.72% | valid setup -> confirm volume and keep break as control line
+01. VIK  [STOCK] | entry=[1;92mENTRY OK[0m | thesis=NO OVERLAY(0.0) | [1;96mNEAR BREAKOUT[0m | grade=A score=10.0 | price=101.10 break=103.35 | dist=+2.23% room=+8.89% | 10dma=+0.44% 40dma=+10.68% 50dma=+13.41% 200dma=+15.05% | valid setup -> confirm volume and keep break as control line
+02. DPZ  [STOCK] | entry=[1;92mENTRY OK[0m | thesis=NO OVERLAY(0.0) | [1;96mNEAR BREAKOUT[0m | grade=A score=7.0 | price=363.31 break=370.27 | dist=+1.92% room=+2.44% | 10dma=+1.77% 40dma=+8.99% 50dma=+11.03% 200dma=+8.10% | valid setup -> confirm volume and keep break as control line
+03. LDOS  [STOCK] | entry=[1;92mENTRY OK[0m | thesis=NO OVERLAY(0.0) | [1;96mNEAR BREAKOUT[0m | grade=A score=5.0 | price=142.33 break=145.27 | dist=+2.07% room=+2.07% | 10dma=+5.83% 40dma=+7.48% 50dma=+9.59% 200dma=+5.91% | valid setup -> confirm volume and keep break as control line
+04. PPH  [STOCK] | entry=[1;92mENTRY OK[0m | thesis=NO OVERLAY(0.0) | [1;96mNEAR BREAKOUT[0m | grade=A score=9.0 | price=121.63 break=124.17 | dist=+2.09% room=+2.09% | 10dma=+0.95% 40dma=+2.99% 50dma=+4.56% 200dma=+11.15% | valid setup -> confirm volume and keep break as control line
+05. TRV  [STOCK] | entry=[1;92mENTRY OK[0m | thesis=NO OVERLAY(0.0) | [1;96mNEAR BREAKOUT[0m | grade=A score=9.0 | price=408.50 break=418.00 | dist=+2.33% room=+2.33% | 10dma=+0.77% 40dma=+2.62% 50dma=+4.44% 200dma=+18.60% | valid setup -> confirm volume and keep break as control line
+06. ED  [STOCK] | entry=[1;92mENTRY OK[0m | thesis=NO OVERLAY(0.0) | [1;96mNEAR BREAKOUT[0m | grade=A score=9.0 | price=119.95 break=122.75 | dist=+2.33% room=+2.33% | 10dma=-0.02% 40dma=+2.27% 50dma=+4.55% 200dma=+8.47% | valid setup -> confirm volume and keep break as control line | 10DMA lost -> short-term execution caution
+07. STZ  [STOCK] | entry=[1;92mENTRY OK[0m | thesis=NO OVERLAY(0.0) | [1;96mNEAR BREAKOUT[0m | grade=A score=7.0 | price=146.05 break=149.47 | dist=+2.34% room=+2.31% | 10dma=+2.17% 40dma=+4.85% 50dma=+8.29% 200dma=+4.56% | valid setup -> confirm volume and keep break as control line
+08. CHD  [STOCK] | entry=[1;92mENTRY OK[0m | thesis=NO OVERLAY(0.0) | [1;96mNEAR BREAKOUT[0m | grade=A score=9.0 | price=112.83 break=115.50 | dist=+2.37% room=+2.33% | 10dma=+0.06% 40dma=+3.09% 50dma=+5.64% 200dma=+13.23% | valid setup -> confirm volume and keep break as control line
+09. MSCI  [STOCK] | entry=[1;92mENTRY OK[0m | thesis=NO OVERLAY(0.0) | [1;96mNEAR BREAKOUT[0m | grade=A score=9.0 | price=665.20 break=681.04 | dist=+2.38% room=+2.38% | 10dma=+2.38% 40dma=+5.81% 50dma=+8.46% 200dma=+13.98% | valid setup -> confirm volume and keep break as control line
+10. V  [STOCK] | entry=[1;96mSMALL SIZE[0m | thesis=NO OVERLAY(0.0) | [1;96mNEAR BREAKOUT[0m | grade=B score=6.0 | price=437.47 break=442.23 | dist=+1.09% room=+1.09% | 10dma=+1.98% 40dma=+4.99% 50dma=+7.36% 200dma=+23.24% | room is tight -> size smaller or require stronger volume
 
 --- HOLD ONLY / MANUAL ∩ SAFE ---
 (none)
@@ -27,25 +27,28 @@ Overlay purpose: reward strong company/theme/cycle/news/flow stories while keepi
 (none)
 
 --- HOLD ONLY / SAFE ONLY ---
-01. CBOE  [STOCK] | entry=[1;95mHOLD ONLY[0m | thesis=NO OVERLAY(0.0) | [1;96mNEAR BREAKOUT[0m | grade=C score=6.0 | price=383.52 break=383.80 | dist=+0.07% room=-0.98% | 10dma=+5.48% 40dma=+11.27% 50dma=+15.79% 200dma=+26.38% | late / target1 passed -> prefer hold-only or wait for fresh setup
-02. NDAQ  [STOCK] | entry=[1;95mHOLD ONLY[0m | thesis=NO OVERLAY(0.0) | [1;96mNEAR BREAKOUT[0m | grade=C score=6.0 | price=112.36 break=113.67 | dist=+1.17% room=-0.81% | 10dma=+2.46% 40dma=+7.24% 50dma=+9.90% 200dma=+21.04% | late / target1 passed -> prefer hold-only or wait for fresh setup
-03. LYV  [STOCK] | entry=[1;95mHOLD ONLY[0m | thesis=NO OVERLAY(0.0) | [1;96mNEAR BREAKOUT[0m | grade=C score=4.0 | price=191.37 break=193.93 | dist=+1.34% room=-1.82% | 10dma=+2.64% 40dma=+7.26% 50dma=+8.24% 200dma=+11.98% | late / target1 passed -> prefer hold-only or wait for fresh setup
-04. IR  [STOCK] | entry=[1;95mHOLD ONLY[0m | thesis=NO OVERLAY(0.0) | [1;96mNEAR BREAKOUT[0m | grade=C score=4.0 | price=88.21 break=89.42 | dist=+1.37% room=-0.56% | 10dma=+2.60% 40dma=+7.86% 50dma=+9.11% 200dma=+10.04% | late / target1 passed -> prefer hold-only or wait for fresh setup
-05. IDU  [STOCK] | entry=[1;95mHOLD ONLY[0m | thesis=NO OVERLAY(0.0) | [1;96mNEAR BREAKOUT[0m | grade=C score=1.0 | price=112.97 break=114.62 | dist=+1.46% room=-1.71% | 10dma=+0.54% 40dma=+2.27% 50dma=+3.70% 200dma=+0.51% | late / target1 passed -> prefer hold-only or wait for fresh setup
-06. MCD  [STOCK] | entry=[1;95mHOLD ONLY[0m | thesis=NO OVERLAY(0.0) | [1;96mNEAR BREAKOUT[0m | grade=C score=4.0 | price=284.07 break=288.72 | dist=+1.64% room=-1.89% | 10dma=+1.39% 40dma=+7.02% 50dma=+9.70% 200dma=+2.21% | late / target1 passed -> prefer hold-only or wait for fresh setup
-07. MRSH  [STOCK] | entry=[1;95mHOLD ONLY[0m | thesis=NO OVERLAY(0.0) | [1;96mNEAR BREAKOUT[0m | grade=C score=6.0 | price=215.99 break=219.90 | dist=+1.81% room=-0.92% | 10dma=+0.93% 40dma=+6.83% 50dma=+10.11% 200dma=+19.50% | late / target1 passed -> prefer hold-only or wait for fresh setup
-08. IDXX  [STOCK] | entry=[1;95mHOLD ONLY[0m | thesis=NO OVERLAY(0.0) | [1;96mNEAR BREAKOUT[0m | grade=C score=4.0 | price=718.38 break=734.13 | dist=+2.19% room=-0.65% | 10dma=+0.91% 40dma=+11.51% 50dma=+15.98% 200dma=+24.44% | late / target1 passed -> prefer hold-only or wait for fresh setup
-09. FNV  [STOCK] | entry=[1;95mHOLD ONLY[0m | thesis=NO OVERLAY(0.0) | [1;96mNEAR BREAKOUT[0m | grade=C score=4.0 | price=267.01 break=273.00 | dist=+2.24% room=-0.43% | 10dma=+4.66% 40dma=+9.49% 50dma=+9.71% 200dma=+11.34% | late / target1 passed -> prefer hold-only or wait for fresh setup
-10. AWK  [STOCK] | entry=[1;95mHOLD ONLY[0m | thesis=NO OVERLAY(0.0) | [1;96mNEAR BREAKOUT[0m | grade=C score=6.0 | price=159.00 break=159.14 | dist=+0.09% room=-3.34% | 10dma=+3.76% 40dma=+9.07% 50dma=+11.69% 200dma=+17.66% | late / target1 passed -> prefer hold-only or wait for fresh setup
+01. BR  [STOCK] | entry=[1;95mHOLD ONLY[0m | thesis=NO OVERLAY(0.0) | [1;96mNEAR BREAKOUT[0m | grade=C score=6.0 | price=196.54 break=197.60 | dist=+0.54% room=-0.26% | 10dma=+6.29% 40dma=+7.00% 50dma=+9.65% 200dma=+18.86% | late / target1 passed -> prefer hold-only or wait for fresh setup
+02. FOX  [STOCK] | entry=[1;95mHOLD ONLY[0m | thesis=NO OVERLAY(0.0) | [1;96mNEAR BREAKOUT[0m | grade=C score=6.0 | price=63.73 break=64.61 | dist=+1.38% room=-1.98% | 10dma=+5.44% 40dma=+8.00% 50dma=+9.11% 200dma=+14.04% | late / target1 passed -> prefer hold-only or wait for fresh setup
+03. IDXX  [STOCK] | entry=[1;95mHOLD ONLY[0m | thesis=NO OVERLAY(0.0) | [1;96mNEAR BREAKOUT[0m | grade=C score=4.0 | price=722.32 break=734.13 | dist=+1.64% room=-1.19% | 10dma=+0.96% 40dma=+11.27% 50dma=+15.90% 200dma=+25.01% | late / target1 passed -> prefer hold-only or wait for fresh setup
+04. FOXA  [STOCK] | entry=[1;95mHOLD ONLY[0m | thesis=NO OVERLAY(0.0) | [1;96mNEAR BREAKOUT[0m | grade=C score=6.0 | price=71.03 break=72.24 | dist=+1.70% room=-0.79% | 10dma=+5.28% 40dma=+7.48% 50dma=+8.65% 200dma=+14.00% | late / target1 passed -> prefer hold-only or wait for fresh setup
+05. MCD  [STOCK] | entry=[1;95mHOLD ONLY[0m | thesis=NO OVERLAY(0.0) | [1;96mNEAR BREAKOUT[0m | grade=C score=4.0 | price=283.35 break=288.72 | dist=+1.90% room=-1.64% | 10dma=+0.88% 40dma=+6.27% 50dma=+9.00% 200dma=+2.04% | late / target1 passed -> prefer hold-only or wait for fresh setup
+06. MRSH  [STOCK] | entry=[1;95mHOLD ONLY[0m | thesis=NO OVERLAY(0.0) | [1;96mNEAR BREAKOUT[0m | grade=C score=4.0 | price=215.69 break=219.90 | dist=+1.95% room=-0.78% | 10dma=+0.39% 40dma=+6.17% 50dma=+9.44% 200dma=+19.21% | late / target1 passed -> prefer hold-only or wait for fresh setup
+07. CBOE  [STOCK] | entry=[1;95mHOLD ONLY[0m | thesis=NO OVERLAY(0.0) | [1;96mNEAR BREAKOUT[0m | grade=C score=6.0 | price=388.74 break=389.27 | dist=+0.14% room=-2.31% | 10dma=+5.92% 40dma=+12.04% 50dma=+16.41% 200dma=+27.89% | late / target1 passed -> prefer hold-only or wait for fresh setup
+08. CCEP  [STOCK] | entry=[1;95mHOLD ONLY[0m | thesis=NO OVERLAY(0.0) | [1;96mNEAR BREAKOUT[0m | grade=C score=6.0 | price=122.39 break=122.86 | dist=+0.38% room=-9.66% | 10dma=+2.77% 40dma=+6.12% 50dma=+8.57% 200dma=+18.20% | late / target1 passed -> prefer hold-only or wait for fresh setup
+09. GEN  [STOCK] | entry=[1;95mHOLD ONLY[0m | thesis=NO OVERLAY(0.0) | [1;96mNEAR BREAKOUT[0m | grade=C score=4.0 | price=32.81 break=33.07 | dist=+0.79% room=-4.91% | 10dma=+5.69% 40dma=+15.11% 50dma=+20.26% 200dma=+30.47% | late / target1 passed -> prefer hold-only or wait for fresh setup
+10. CLX  [STOCK] | entry=[1;95mHOLD ONLY[0m | thesis=NO OVERLAY(0.0) | [1;96mNEAR BREAKOUT[0m | grade=C score=2.0 | price=113.39 break=114.63 | dist=+1.09% room=-3.50% | 10dma=+2.02% 40dma=+13.88% 50dma=+17.97% 200dma=+15.23% | late / target1 passed -> prefer hold-only or wait for fresh setup
 
 --- AVOID NEW / SAFE ONLY ---
-01. EXPD  [STOCK] | entry=[1;91mAVOID NEW[0m | thesis=NO OVERLAY(0.0) | [1;96mNEAR BREAKOUT[0m | grade=C score=0.0 | price=207.56 break=209.38 | dist=+0.88% room=+0.18% | 10dma=+2.58% 40dma=+5.38% 50dma=+6.07% 200dma=+20.89% | too hot + weak score -> avoid new entry, wait for reset
-02. BBH  [STOCK] | entry=[1;91mAVOID NEW[0m | thesis=NO OVERLAY(0.0) | [1;96mNEAR BREAKOUT[0m | grade=C score=0.0 | price=268.39 break=270.50 | dist=+0.79% room=-1.73% | 10dma=+2.61% 40dma=+6.27% 50dma=+7.33% 200dma=+25.33% | too hot + weak score -> avoid new entry, wait for reset
-03. TKO  [STOCK] | entry=[1;91mAVOID NEW[0m | thesis=NO OVERLAY(0.0) | [1;96mNEAR BREAKOUT[0m | grade=C score=-2.0 | price=210.28 break=213.81 | dist=+1.68% room=-3.95% | 10dma=+5.86% 40dma=+12.47% 50dma=+13.53% 200dma=+9.62% | too hot + weak score -> avoid new entry, wait for reset
-04. DIS  [STOCK] | entry=[1;91mAVOID NEW[0m | thesis=NO OVERLAY(0.0) | [1;96mNEAR BREAKOUT[0m | grade=C score=0.0 | price=132.94 break=133.08 | dist=+0.11% room=-17.69% | 10dma=+3.90% 40dma=+12.93% 50dma=+15.49% 200dma=+26.44% | too hot + weak score -> avoid new entry, wait for reset
-05. INSM  [STOCK] | entry=[1;91mAVOID NEW[0m | thesis=NO OVERLAY(0.0) | [1;96mNEAR BREAKOUT[0m | grade=C score=-2.0 | price=170.51 break=171.31 | dist=+0.47% room=-23.27% | 10dma=+1.28% 40dma=+37.85% 50dma=+41.46% 200dma=+38.20% | too hot + weak score -> avoid new entry, wait for reset
-06. ACM  [STOCK] | entry=[1;91mAVOID NEW[0m | thesis=NO OVERLAY(0.0) | [1;96mNEAR BREAKOUT[0m | grade=C score=-2.0 | price=86.29 break=86.80 | dist=+0.59% room=-10.94% | 10dma=+3.07% 40dma=+22.36% 50dma=+26.37% 200dma=+17.24% | too hot + weak score -> avoid new entry, wait for reset
-07. TGT  [STOCK] | entry=[1;91mAVOID NEW[0m | thesis=NO OVERLAY(0.0) | [1;96mNEAR BREAKOUT[0m | grade=C score=0.0 | price=178.70 break=180.86 | dist=+1.21% room=-10.02% | 10dma=+2.79% 40dma=+10.71% 50dma=+11.58% 200dma=+26.75% | too hot + weak score -> avoid new entry, wait for reset
+01. LNG  [STOCK] | entry=[1;91mAVOID NEW[0m | thesis=NO OVERLAY(0.0) | [1;96mNEAR BREAKOUT[0m | grade=B score=3.0 | price=325.79 break=330.73 | dist=+1.52% room=+1.52% | 10dma=+3.26% 40dma=+8.23% 50dma=+10.21% 200dma=+21.41% | too hot -> avoid new entry, wait for reset or tight base
+02. EXPD  [STOCK] | entry=[1;91mAVOID NEW[0m | thesis=NO OVERLAY(0.0) | [1;96mNEAR BREAKOUT[0m | grade=B score=2.0 | price=205.71 break=209.38 | dist=+1.78% room=+1.08% | 10dma=+1.15% 40dma=+4.28% 50dma=+4.94% 200dma=+19.62% | too hot -> avoid new entry, wait for reset or tight base
+03. CSCO  [STOCK] | entry=[1;91mAVOID NEW[0m | thesis=NO OVERLAY(0.0) | [1;96mNEAR BREAKOUT[0m | grade=B score=2.0 | price=117.01 break=119.62 | dist=+2.23% room=+1.40% | 10dma=+13.31% 40dma=+13.67% 50dma=+11.44% 200dma=+12.62% | too hot -> avoid new entry, wait for reset or tight base
+04. ICE  [STOCK] | entry=[1;91mAVOID NEW[0m | thesis=NO OVERLAY(0.0) | [1;96mNEAR BREAKOUT[0m | grade=C score=0.0 | price=181.10 break=181.76 | dist=+0.36% room=+0.15% | 10dma=+1.73% 40dma=+6.48% 50dma=+8.62% 200dma=+16.24% | too hot + weak score -> avoid new entry, wait for reset
+05. BBH  [STOCK] | entry=[1;91mAVOID NEW[0m | thesis=NO OVERLAY(0.0) | [1;96mNEAR BREAKOUT[0m | grade=C score=0.0 | price=268.27 break=270.50 | dist=+0.83% room=-1.69% | 10dma=+1.82% 40dma=+5.92% 50dma=+7.09% 200dma=+25.07% | too hot + weak score -> avoid new entry, wait for reset
+06. REGN  [STOCK] | entry=[1;91mAVOID NEW[0m | thesis=NO OVERLAY(0.0) | [1;96mNEAR BREAKOUT[0m | grade=C score=0.0 | price=1060.48 break=1061.95 | dist=+0.14% room=-6.48% | 10dma=+5.80% 40dma=+16.66% 50dma=+21.07% 200dma=+38.96% | too hot + weak score -> avoid new entry, wait for reset
+07. IBM  [STOCK] | entry=[1;91mAVOID NEW[0m | thesis=NO OVERLAY(0.0) | [1;96mNEAR BREAKOUT[0m | grade=C score=-2.0 | price=286.19 break=286.91 | dist=+0.25% room=-9.20% | 10dma=+11.31% 40dma=+16.01% 50dma=+18.26% 200dma=+17.14% | too hot + weak score -> avoid new entry, wait for reset
+08. WTW  [STOCK] | entry=[1;91mAVOID NEW[0m | thesis=NO OVERLAY(0.0) | [1;96mNEAR BREAKOUT[0m | grade=C score=0.0 | price=360.07 break=361.84 | dist=+0.49% room=-4.21% | 10dma=+1.59% 40dma=+8.32% 50dma=+11.01% 200dma=+19.84% | too hot + weak score -> avoid new entry, wait for reset
+09. LYV  [STOCK] | entry=[1;91mAVOID NEW[0m | thesis=NO OVERLAY(0.0) | [1;96mNEAR BREAKOUT[0m | grade=C score=0.0 | price=192.35 break=193.93 | dist=+0.82% room=-2.32% | 10dma=+2.54% 40dma=+7.46% 50dma=+8.55% 200dma=+12.44% | too hot + weak score -> avoid new entry, wait for reset
+10. NDAQ  [STOCK] | entry=[1;91mAVOID NEW[0m | thesis=NO OVERLAY(0.0) | [1;96mNEAR BREAKOUT[0m | grade=C score=0.0 | price=116.02 break=117.13 | dist=+0.96% room=-3.94% | 10dma=+4.77% 40dma=+10.16% 50dma=+12.96% 200dma=+24.74% | too hot + weak score -> avoid new entry, wait for reset
 
 (기본 상세는 PREBREAK OK / ENTRY OK / SMALL SIZE만 보여줌. HOLD ONLY / AVOID NEW는 summary에서 보고, 전체는 --full-details로 확인.)
 
@@ -58,56 +61,58 @@ Overlay purpose: reward strong company/theme/cycle/news/flow stories while keepi
 --- SAFE ONLY / TOP DETAIL ---
 
 [1순위 상세]
-DPZ | asset=STOCK | [1;96mNEAR BREAKOUT[0m | entry=[1;92mENTRY OK[0m | safe=Y | grade=A score=5.0 | thesis=NO OVERLAY(0.0) T/C/N/F/Q=0/0/0/0/0 | breakout=N retest=Y | price=363.24 break=370.27 | ext=-1.90% | dist=+1.94% | rsi=66.56 | room_pct=+2.46% | weekly_r1=372.16 | room_left=8.92 | sma10=Y px_vs_sma10=+1.98% slope10= | sma40=Y px_vs_sma40=+9.40% slope40= | sma50=Y px_vs_sma50=+11.50% | sma200=Y px_vs_sma200=+8.02%
+VIK | asset=STOCK | [1;96mNEAR BREAKOUT[0m | entry=[1;92mENTRY OK[0m | safe=Y | grade=A score=10.0 | thesis=NO OVERLAY(0.0) T/C/N/F/Q=0/0/0/0/0 | breakout=N retest=Y | price=101.10 break=103.35 | ext=-2.18% | dist=+2.23% | rsi=62.02 | room_pct=+8.89% | weekly_r1=110.09 | room_left=8.99 | sma10=Y px_vs_sma10=+0.44% slope10= | sma40=Y px_vs_sma40=+10.68% slope40= | sma50=Y px_vs_sma50=+13.41% | sma200=Y px_vs_sma200=+15.05%
     why: just below break_level; retest/trigger setup looks clean
     manage: valid setup -> confirm volume and keep break as control line
 
 [2순위 상세]
-STZ | asset=STOCK | [1;96mNEAR BREAKOUT[0m | entry=[1;92mENTRY OK[0m | safe=Y | grade=A score=4.0 | thesis=NO OVERLAY(0.0) T/C/N/F/Q=0/0/0/0/0 | breakout=N retest=Y | price=146.41 break=149.47 | ext=-2.05% | dist=+2.09% | rsi=49.55 | room_pct=+2.06% | weekly_r1=149.43 | room_left=3.02 | sma10=Y px_vs_sma10=+3.01% slope10= | sma40=Y px_vs_sma40=+5.48% slope40= | sma50=Y px_vs_sma50=+9.09% | sma200=Y px_vs_sma200=+4.77%
+DPZ | asset=STOCK | [1;96mNEAR BREAKOUT[0m | entry=[1;92mENTRY OK[0m | safe=Y | grade=A score=7.0 | thesis=NO OVERLAY(0.0) T/C/N/F/Q=0/0/0/0/0 | breakout=N retest=Y | price=363.31 break=370.27 | ext=-1.88% | dist=+1.92% | rsi=64.17 | room_pct=+2.44% | weekly_r1=372.16 | room_left=8.85 | sma10=Y px_vs_sma10=+1.77% slope10= | sma40=Y px_vs_sma40=+8.99% slope40= | sma50=Y px_vs_sma50=+11.03% | sma200=Y px_vs_sma200=+8.10%
     why: just below break_level; retest/trigger setup looks clean
     manage: valid setup -> confirm volume and keep break as control line
 
 [3순위 상세]
-A | asset=STOCK | [1;96mNEAR BREAKOUT[0m | entry=[1;92mENTRY OK[0m | safe=Y | grade=A score=9.0 | thesis=NO OVERLAY(0.0) T/C/N/F/Q=0/0/0/0/0 | breakout=N retest=Y | price=184.95 break=188.99 | ext=-2.14% | dist=+2.18% | rsi=63.44 | room_pct=+2.18% | weekly_r1=188.99 | room_left=4.04 | sma10=Y px_vs_sma10=+1.95% slope10= | sma40=Y px_vs_sma40=+4.80% slope40= | sma50=Y px_vs_sma50=+5.51% | sma200=Y px_vs_sma200=+30.50%
+LDOS | asset=STOCK | [1;96mNEAR BREAKOUT[0m | entry=[1;92mENTRY OK[0m | safe=Y | grade=A score=5.0 | thesis=NO OVERLAY(0.0) T/C/N/F/Q=0/0/0/0/0 | breakout=N retest=Y | price=142.33 break=145.27 | ext=-2.02% | dist=+2.07% | rsi=69.45 | room_pct=+2.07% | weekly_r1=145.27 | room_left=2.94 | sma10=Y px_vs_sma10=+5.83% slope10= | sma40=Y px_vs_sma40=+7.48% slope40= | sma50=Y px_vs_sma50=+9.59% | sma200=Y px_vs_sma200=+5.91%
     why: just below break_level; retest/trigger setup looks clean
     manage: valid setup -> confirm volume and keep break as control line
 
 [4순위 상세]
-CNP | asset=STOCK | [1;96mNEAR BREAKOUT[0m | entry=[1;92mENTRY OK[0m | safe=Y | grade=A score=7.0 | thesis=NO OVERLAY(0.0) T/C/N/F/Q=0/0/0/0/0 | breakout=N retest=Y | price=41.83 break=42.76 | ext=-2.17% | dist=+2.22% | rsi=61.57 | room_pct=+2.22% | weekly_r1=42.76 | room_left=0.93 | sma10=Y px_vs_sma10=+2.36% slope10= | sma40=Y px_vs_sma40=+2.68% slope40= | sma50=Y px_vs_sma50=+4.22% | sma200=Y px_vs_sma200=+0.51%
+PPH | asset=STOCK | [1;96mNEAR BREAKOUT[0m | entry=[1;92mENTRY OK[0m | safe=Y | grade=A score=9.0 | thesis=NO OVERLAY(0.0) T/C/N/F/Q=0/0/0/0/0 | breakout=N retest=Y | price=121.63 break=124.17 | ext=-2.05% | dist=+2.09% | rsi=54.52 | room_pct=+2.09% | weekly_r1=124.17 | room_left=2.54 | sma10=Y px_vs_sma10=+0.95% slope10= | sma40=Y px_vs_sma40=+2.99% slope40= | sma50=Y px_vs_sma50=+4.56% | sma200=Y px_vs_sma200=+11.15%
     why: just below break_level; retest/trigger setup looks clean
     manage: valid setup -> confirm volume and keep break as control line
 
 [5순위 상세]
-SPGI | asset=STOCK | [1;96mNEAR BREAKOUT[0m | entry=[1;92mENTRY OK[0m | safe=Y | grade=A score=9.0 | thesis=NO OVERLAY(0.0) T/C/N/F/Q=0/0/0/0/0 | breakout=N retest=Y | price=475.33 break=485.99 | ext=-2.19% | dist=+2.24% | rsi=52.20 | room_pct=+2.24% | weekly_r1=485.99 | room_left=10.66 | sma10=Y px_vs_sma10=+2.77% slope10= | sma40=Y px_vs_sma40=+4.60% slope40= | sma50=Y px_vs_sma50=+7.41% | sma200=Y px_vs_sma200=+13.54%
+TRV | asset=STOCK | [1;96mNEAR BREAKOUT[0m | entry=[1;92mENTRY OK[0m | safe=Y | grade=A score=9.0 | thesis=NO OVERLAY(0.0) T/C/N/F/Q=0/0/0/0/0 | breakout=N retest=Y | price=408.50 break=418.00 | ext=-2.27% | dist=+2.33% | rsi=60.60 | room_pct=+2.33% | weekly_r1=418.00 | room_left=9.50 | sma10=Y px_vs_sma10=+0.77% slope10= | sma40=Y px_vs_sma40=+2.62% slope40= | sma50=Y px_vs_sma50=+4.44% | sma200=Y px_vs_sma200=+18.60%
     why: just below break_level; retest/trigger setup looks clean
     manage: valid setup -> confirm volume and keep break as control line
 
 [6순위 상세]
-WM | asset=STOCK | [1;96mNEAR BREAKOUT[0m | entry=[1;92mENTRY OK[0m | safe=Y | grade=A score=7.0 | thesis=NO OVERLAY(0.0) T/C/N/F/Q=0/0/0/0/0 | breakout=N retest=Y | price=244.42 break=249.92 | ext=-2.20% | dist=+2.25% | rsi=50.17 | room_pct=+2.25% | weekly_r1=249.92 | room_left=5.50 | sma10=Y px_vs_sma10=+0.10% slope10= | sma40=Y px_vs_sma40=+3.34% slope40= | sma50=Y px_vs_sma50=+6.02% | sma200=Y px_vs_sma200=+7.73%
+ED | asset=STOCK | [1;96mNEAR BREAKOUT[0m | entry=[1;92mENTRY OK[0m | safe=Y | grade=A score=9.0 | thesis=NO OVERLAY(0.0) T/C/N/F/Q=0/0/0/0/0 | breakout=N retest=Y | price=119.95 break=122.75 | ext=-2.28% | dist=+2.33% | rsi=53.23 | room_pct=+2.33% | weekly_r1=122.75 | room_left=2.80 | sma10=N px_vs_sma10=-0.02% slope10= | sma40=Y px_vs_sma40=+2.27% slope40= | sma50=Y px_vs_sma50=+4.55% | sma200=Y px_vs_sma200=+8.47%
     why: just below break_level; retest/trigger setup looks clean
-    manage: valid setup -> confirm volume and keep break as control line
+    manage: valid setup -> confirm volume and keep break as control line | 10DMA lost -> short-term execution caution
+    safe warning: below 10DMA (-0.02%)
 
 [7순위 상세]
-BAX | asset=STOCK | [1;96mNEAR BREAKOUT[0m | entry=[1;92mENTRY OK[0m | safe=Y | grade=A score=9.0 | thesis=NO OVERLAY(0.0) T/C/N/F/Q=0/0/0/0/0 | breakout=N retest=Y | price=26.98 break=27.59 | ext=-2.21% | dist=+2.26% | rsi=62.20 | room_pct=+2.26% | weekly_r1=27.59 | room_left=0.61 | sma10=Y px_vs_sma10=+1.65% slope10= | sma40=Y px_vs_sma40=+5.30% slope40= | sma50=Y px_vs_sma50=+6.74% | sma200=Y px_vs_sma200=+22.43%
+STZ | asset=STOCK | [1;96mNEAR BREAKOUT[0m | entry=[1;92mENTRY OK[0m | safe=Y | grade=A score=7.0 | thesis=NO OVERLAY(0.0) T/C/N/F/Q=0/0/0/0/0 | breakout=N retest=Y | price=146.05 break=149.47 | ext=-2.29% | dist=+2.34% | rsi=54.36 | room_pct=+2.31% | weekly_r1=149.43 | room_left=3.38 | sma10=Y px_vs_sma10=+2.17% slope10= | sma40=Y px_vs_sma40=+4.85% slope40= | sma50=Y px_vs_sma50=+8.29% | sma200=Y px_vs_sma200=+4.56%
     why: just below break_level; retest/trigger setup looks clean
     manage: valid setup -> confirm volume and keep break as control line
 
 [8순위 상세]
-TRV | asset=STOCK | [1;96mNEAR BREAKOUT[0m | entry=[1;92mENTRY OK[0m | safe=Y | grade=A score=9.0 | thesis=NO OVERLAY(0.0) T/C/N/F/Q=0/0/0/0/0 | breakout=N retest=Y | price=408.73 break=418.00 | ext=-2.22% | dist=+2.27% | rsi=55.00 | room_pct=+2.27% | weekly_r1=418.00 | room_left=9.27 | sma10=Y px_vs_sma10=+1.17% slope10= | sma40=Y px_vs_sma40=+2.92% slope40= | sma50=Y px_vs_sma50=+4.74% | sma200=Y px_vs_sma200=+18.85%
+CHD | asset=STOCK | [1;96mNEAR BREAKOUT[0m | entry=[1;92mENTRY OK[0m | safe=Y | grade=A score=9.0 | thesis=NO OVERLAY(0.0) T/C/N/F/Q=0/0/0/0/0 | breakout=N retest=Y | price=112.83 break=115.50 | ext=-2.31% | dist=+2.37% | rsi=51.29 | room_pct=+2.33% | weekly_r1=115.46 | room_left=2.63 | sma10=Y px_vs_sma10=+0.06% slope10= | sma40=Y px_vs_sma40=+3.09% slope40= | sma50=Y px_vs_sma50=+5.64% | sma200=Y px_vs_sma200=+13.23%
     why: just below break_level; retest/trigger setup looks clean
     manage: valid setup -> confirm volume and keep break as control line
 
 [9순위 상세]
-FTV | asset=STOCK | [1;96mNEAR BREAKOUT[0m | entry=[1;92mENTRY OK[0m | safe=Y | grade=A score=6.0 | thesis=NO OVERLAY(0.0) T/C/N/F/Q=0/0/0/0/0 | breakout=N retest=Y | price=67.41 break=68.94 | ext=-2.22% | dist=+2.27% | rsi=49.41 | room_pct=+2.27% | weekly_r1=68.94 | room_left=1.53 | sma10=Y px_vs_sma10=+0.66% slope10= | sma40=Y px_vs_sma40=+4.86% slope40= | sma50=Y px_vs_sma50=+7.47% | sma200=Y px_vs_sma200=+12.33%
+MSCI | asset=STOCK | [1;96mNEAR BREAKOUT[0m | entry=[1;92mENTRY OK[0m | safe=Y | grade=A score=9.0 | thesis=NO OVERLAY(0.0) T/C/N/F/Q=0/0/0/0/0 | breakout=N retest=Y | price=665.20 break=681.04 | ext=-2.33% | dist=+2.38% | rsi=63.14 | room_pct=+2.38% | weekly_r1=681.04 | room_left=15.84 | sma10=Y px_vs_sma10=+2.38% slope10= | sma40=Y px_vs_sma40=+5.81% slope40= | sma50=Y px_vs_sma50=+8.46% | sma200=Y px_vs_sma200=+13.98%
     why: just below break_level; retest/trigger setup looks clean
     manage: valid setup -> confirm volume and keep break as control line
 
 [10순위 상세]
-RSG | asset=STOCK | [1;96mNEAR BREAKOUT[0m | entry=[1;92mENTRY OK[0m | safe=Y | grade=A score=6.0 | thesis=NO OVERLAY(0.0) T/C/N/F/Q=0/0/0/0/0 | breakout=N retest=Y | price=251.01 break=256.79 | ext=-2.25% | dist=+2.30% | rsi=42.72 | room_pct=+2.30% | weekly_r1=256.79 | room_left=5.78 | sma10=Y px_vs_sma10=+0.22% slope10= | sma40=Y px_vs_sma40=+3.23% slope40= | sma50=Y px_vs_sma50=+5.87% | sma200=Y px_vs_sma200=+13.72%
+V | asset=STOCK | [1;96mNEAR BREAKOUT[0m | entry=[1;96mSMALL SIZE[0m | safe=Y | grade=B score=6.0 | thesis=NO OVERLAY(0.0) T/C/N/F/Q=0/0/0/0/0 | breakout=N retest=Y | price=437.47 break=442.23 | ext=-1.08% | dist=+1.09% | rsi=65.86 | room_pct=+1.09% | weekly_r1=442.23 | room_left=4.76 | sma10=Y px_vs_sma10=+1.98% slope10= | sma40=Y px_vs_sma40=+4.99% slope40= | sma50=Y px_vs_sma50=+7.36% | sma200=Y px_vs_sma200=+23.24%
     why: just below break_level; retest/trigger setup looks clean
-    manage: valid setup -> confirm volume and keep break as control line
+    manage: room is tight -> size smaller or require stronger volume
+    safe warning: weekly room small (1.09%)
 
-(나머지 38개 상세는 생략. 필요하면 --detail-top 값을 늘리거나 --full-details 사용)
+(나머지 25개 상세는 생략. 필요하면 --detail-top 값을 늘리거나 --full-details 사용)
 
 Legend:
 - PREBREAK OK = 회사/테마/사이클/뉴스/수급 스토리가 강해 돌파 전 starter 허용
